@@ -10,3 +10,4 @@
 - https://github.com/haoqicat/go-responsive
 - https://github.com/happypeter/gitbeijing
 - https://github.com/haoqicat/tealeaf-http
+- https://github.com/happypeter/js-monkey
