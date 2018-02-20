@@ -9,6 +9,10 @@
 - 整理成统一格式
 - 方便搜索
 
+### 书稿格式
+
+- 书稿目录下不能有 index.md 文件，不然会造成程序报错
+
 ### 书籍
 
 - https://github.com/haoqicat/go-responsive
