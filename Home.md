@@ -1,5 +1,19 @@
 - [需求描述](spec)
 
+### 部署
+
+暂时手动来做吧：
+
+```
+npm run build
+scp -r public/ haoqicat.com
+# haoqicat server
+cd sites/book
+rm -rf *
+mv public/* .
+rm -rf public
+```
+
 ### 选材
 
 基本单元是**书**，所以不是每一节的内容都瞄准解决方案了，那个是好多视频和好奇猫的事。
